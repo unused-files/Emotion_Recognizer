@@ -66,7 +66,7 @@ try:
             if result.face_landmarks and result.face_blendshapes:
                 height, width = frame.shape[:2]
 
-                # Optional - uncomment to activate
+                # Optional - uncomment to show each landmark as a green circle
                 #for landmark in result.face_landmarks[0]:
                 #    x = int(landmark.x * width)
                 #    y = int(landmark.y * height)
